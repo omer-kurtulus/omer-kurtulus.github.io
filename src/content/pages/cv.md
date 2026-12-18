@@ -88,7 +88,7 @@ Stephane Delplasse
 ## Conferences and panels
 
 **2027 (upcoming)** — [*Sonic Archaeology at IRCAM: Somax2 Excavates the Site That Made It*](https://forum.ircam.fr/guest-article/detail/sonic-archaeology-at-ircam-somax2-excavates-the-site-that-made-it-by-omer-kurtulus/),
-IRCAM Forum, IRCAM, Paris — presentation of own project, 24–26 March 2027
+IRCAM Forum, IRCAM, Paris — presentation and live performance, 24–26 March 2027
 
 **2026** — *Whose Music?*, Ulysses Platform — online conference session convened
 by John Harris. Active participant: presentation and discussion of own projects,

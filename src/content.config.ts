@@ -52,7 +52,7 @@ export const ACTIVITY_KINDS = [
   'panel',
   'talk',
   'workshop',
-  'presentation',
+  'presentation-performance',
   'residency',
   'catalogue',
   'founded',
@@ -68,8 +68,9 @@ export const ACTIVITY_KIND_META: Record<ActivityKind, { label: string }> = {
   panel: { label: 'Panel' },
   talk: { label: 'Talk' },
   workshop: { label: 'Workshop' },
-  // Ömer presenting his own project (IRCAM Forum, 2027) — not a workshop he attends.
-  presentation: { label: 'Presentation' },
+  // Ömer presenting his own project and performing it live (IRCAM Forum, 2027) —
+  // not a workshop he attends.
+  'presentation-performance': { label: 'Presentation and performance' },
   residency: { label: 'Residency' },
   catalogue: { label: 'Catalogue' },
   // Something Ömer founded and runs (The Agora of New Music). Founder, never "editor".
