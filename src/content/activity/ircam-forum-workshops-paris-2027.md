@@ -1,31 +1,33 @@
 ---
 title: "Sonic Archaeology at IRCAM: Somax2 Excavates the Site That Made It"
-kind: workshop
+kind: presentation
+# Ömer (18 Dec 2026): the word "workshop" is never printed here. It read as if
+# he were attending one; he presents his own project.
 # Accepted December 2026 as a demo. Dates from IRCAM's own agenda and call for
 # contributions: 24–26 March 2027. The day and hour of the demo are not set yet.
 date: 2027-03-24
 datePrecision: day
-organiser: IRCAM Forum Workshops
-role: Selected demo · Upcoming
+organiser: IRCAM Forum
+role: Selected project · Upcoming
 location: IRCAM, Paris
 summary: >-
-  A demo at the IRCAM Forum Workshops Paris, 24–26 March 2027. It treats IRCAM
-  as an archaeological site and Somax2 as the excavator, and records every slice
-  drawn from IRCAM's own sound archives in a projected ledger.
+  Selected for presentation at the IRCAM Forum in Paris, 24–26 March 2027. The
+  project treats IRCAM as an archaeological site and Somax2 as the excavator, and
+  records every slice drawn from IRCAM's own sound archives in a projected ledger.
 status: published
 links:
   - label: Article on the IRCAM Forum
     url: https://forum.ircam.fr/guest-article/detail/sonic-archaeology-at-ircam-somax2-excavates-the-site-that-made-it-by-omer-kurtulus/
     type: project
-  - label: IRCAM Forum Workshops
+  - label: IRCAM Forum, Paris 2027
     url: https://www.ircam.fr/en/events/ircam-forum-workshops
     type: program
 needsReview: false
 ---
 
-*Sonic Archaeology at IRCAM: Somax2 Excavates the Site That Made It* will be
-presented as a demo at the IRCAM Forum Workshops Paris, held at IRCAM from 24 to
-26 March 2027.
+Ömer Kurtuluş will present *Sonic Archaeology at IRCAM: Somax2 Excavates the
+Site That Made It* as a live demonstration at the IRCAM Forum in Paris, held at
+IRCAM from 24 to 26 March 2027.
 
 The project asks whether an archaeology of sound is possible. It treats IRCAM as
 an archaeological site and Somax2, which was created there, as the excavator

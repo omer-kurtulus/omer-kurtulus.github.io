@@ -74,10 +74,6 @@ selected participant with *What the C\*rp\*s*; online project development in 202
 followed by an on-site residency and public presentation at the Seventh Bled
 Contemporary Music Week, Bled, Slovenia, 14–25 June 2027
 
-**2027 (upcoming)** — IRCAM Forum Workshops Paris, IRCAM — selected demo,
-[*Sonic Archaeology at IRCAM: Somax2 Excavates the Site That Made It*](https://forum.ircam.fr/guest-article/detail/sonic-archaeology-at-ircam-somax2-excavates-the-site-that-made-it-by-omer-kurtulus/),
-24–26 March 2027
-
 **2026** — KEAR Electroacoustic Residency, Bowling Green State University
 **2025** — 46th Bowling Green New Music Festival, composer workshop with Marcos Balter
 **2025** — Flash Mass / Siteworks, Ensemble Ipse, Central Park, New York
@@ -90,6 +86,9 @@ Gadenstätter, Yann Robin, Johannes Maria Staud
 Stephane Delplasse
 
 ## Conferences and panels
+
+**2027 (upcoming)** — [*Sonic Archaeology at IRCAM: Somax2 Excavates the Site That Made It*](https://forum.ircam.fr/guest-article/detail/sonic-archaeology-at-ircam-somax2-excavates-the-site-that-made-it-by-omer-kurtulus/),
+IRCAM Forum, IRCAM, Paris — presentation of own project, 24–26 March 2027
 
 **2026** — *Whose Music?*, Ulysses Platform — online conference session convened
 by John Harris. Active participant: presentation and discussion of own projects,
