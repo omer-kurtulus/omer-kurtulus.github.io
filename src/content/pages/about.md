@@ -1,11 +1,11 @@
 ---
 title: About
 description: >-
-  Ömer Kurtuluş is a composer, music technologist and sound artist whose work
-  develops sonic archaeology as a compositional stance.
+  Ömer Kurtuluş is an Istanbul-based composer, sound artist and music technologist.
+  He approaches music as a practice of sonic archaeology.
 ---
 
-Ömer Kurtuluş is a composer, music technologist and sound artist working across
+Ömer Kurtuluş is a composer, sound artist and music technologist working across
 instrumental, vocal, electroacoustic and multimedia contexts. His compositional
 language is built on a single idea, developed in both his music and his writing:
 **sonic archaeology**.
@@ -60,39 +60,30 @@ platforms.
 
 ## Biography
 
-He was born in Istanbul in 1990 and studied at Mimar Sinan Fine Arts University
-State Conservatory and Istanbul University State Conservatory, where he completed a
-Bachelor's degree in Music Theory and Composition and a Master of Music in
-Composition with Emel Çelebioğlu and Kemal Mete Sakpınar. In 2026 he completed a
-second Master of Music in Composition at Bowling Green State University with
-Christopher Dietz, Marilyn Shrude, Elainie Lillios and Piyawat Louilarpprasert,
-where he was also a Graduate Teaching Assistant in the composition area. He now
-works as a freelance composer and artist.
+Ömer Kurtuluş is an Istanbul-based composer, sound artist, and music technologist.
+He approaches music as a practice of sonic archaeology situated between the extended
+performance possibilities of acoustic instruments, real-time electronics, and
+AI-assisted interactive systems, focusing on processes of memory, erosion, and
+spatial reconstruction in sound.
 
-In 2026 he founded [The Agora of New Music](https://theagoraofnewmusic.com), a free
-meeting place for composers and performers of contemporary music, where performers
-find new works to play and composers find performers — with no prizes, no juries
-and no entry fees.
+Spanning acoustic orchestral and chamber music, live electronics, corpus-based sonic
+architectures, and multichannel fixed media, his catalogue has received over thirty
+performances across Turkey, Italy, Spain, Austria, and the United States by
+ensembles including the Toledo Symphony Orchestra, TAK Ensemble, Ensemble Ipse,
+FLYDLPHN, and Flam-a Duo, alongside international soloists. Selected for
+international programs such as the IRCAM Forum and the .abeceda Institute
+(praelocutio.exordium.prolusio), Kurtuluş has taken part in festivals and
+residencies across Europe and the United States, including Nuova Consonanza, ISA,
+the TAK Residency, the KEAR Electroacoustic Residency, and Lago di Garda.
 
-His music has been performed by the Toledo Symphony Orchestra, TAK Ensemble,
-Ensemble Ipse, FLYDLPHN and Flam-a Duo, among others, in venues including Kobacker
-Hall and Bryan Hall at Bowling Green State University, the Great Lawn of Central Park
-in New York, Süreyya Opera House in Istanbul, and festivals in Austria and Italy. He
-has taken part in numerous residencies and festivals in Turkey, Italy, Austria,
-Slovenia and the United States, including Nuova Consonanza, Lago di Garda, the TAK
-Residency, praelocutio.exordium.prolusio IV, the KEAR Electroacoustic Residency and
-ISA in Mürzzuschlag.
-
-Alongside composition he writes on timbre, phenomenology and the conditions of
-contemporary practice — on Sciarrino's composition of silence, on Saariaho's timbral
-form and auditory segmentation, and on timbre as a category defined largely by what
-it is not.
-
-From 2021 to 2023 he founded and directed ÖKMA, a composition-focused education
-programme in Istanbul, in collaboration with Teknopol Istanbul and Istanbul Health
-Sciences University — teaching composition to children from the age of five,
-including students on the autism spectrum, as part of rehabilitation-oriented
-projects, and founding the Spektrogram Vocal Ensemble.
+Having studied composition at Istanbul University and Bowling Green State
+University, Kurtuluş lectures at universities on metacomposition and AI aesthetics.
+Actively engaged in the staging and circulation of contemporary music, he has
+organized and produced concerts within the MidAmerican Center for Contemporary Music
+(MACCM) and BGNMF, and directs [The Agora of New
+Music](https://theagoraofnewmusic.com), an international new-music platform he
+founded to establish a direct production network connecting composers, performers,
+and organizers.
 
 ## Areas of work
 
