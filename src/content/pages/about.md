@@ -77,13 +77,13 @@ residencies across Europe and the United States, including Nuova Consonanza, ISA
 the TAK Residency, the KEAR Electroacoustic Residency, and Lago di Garda.
 
 Having studied composition at Istanbul University and Bowling Green State
-University, Kurtuluş lectures at universities on metacomposition and AI aesthetics.
-Actively engaged in the staging and circulation of contemporary music, he has
-organized and produced concerts within the MidAmerican Center for Contemporary Music
-(MACCM) and BGNMF, and directs [The Agora of New
-Music](https://theagoraofnewmusic.com), an international new-music platform he
-founded to establish a direct production network connecting composers, performers,
-and organizers.
+University, Kurtuluş lectures at universities on metacomposition, metacreativity,
+and the delegation of creative processes to automation. Actively engaged in the
+staging and circulation of contemporary music, he has organized and produced
+concerts within the MidAmerican Center for Contemporary Music (MACCM) and BGNMF, and
+directs [The Agora of New Music](https://theagoraofnewmusic.com), an international
+new-music platform he founded to establish a direct production network connecting
+composers, performers, and organizers.
 
 ## Areas of work
 
