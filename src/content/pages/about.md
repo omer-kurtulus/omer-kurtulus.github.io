@@ -51,7 +51,7 @@ built on a navigable corpus of the ensemble's own recorded playing; and through
 multichannel work in which every layer sounds at once, separated only by height,
 because nothing has to come first.
 
-His engagement with AI belongs to the same argument rather than to a separate
+His engagement with machine learning belongs to the same argument rather than to a separate
 technical interest. He distinguishes generative from assistive systems and works
 with the latter as instruments of analysis and corpus-based listening — SoMax 2,
 FluCoMa, RAVE, all inside Max/MSP — reframing the debate from within the ecosystem
@@ -63,8 +63,8 @@ platforms.
 Ömer Kurtuluş is an Istanbul-based composer, sound artist, and music technologist.
 He approaches music as a practice of sonic archaeology situated between the extended
 performance possibilities of acoustic instruments, real-time electronics, and
-AI-assisted interactive systems, focusing on processes of memory, erosion, and
-spatial reconstruction in sound.
+interactive systems built on machine learning, focusing on processes of memory,
+erosion, and spatial reconstruction in sound.
 
 Spanning acoustic orchestral and chamber music, live electronics, corpus-based sonic
 architectures, and multichannel fixed media, his catalogue has received over thirty
@@ -90,7 +90,7 @@ composers, performers, and organizers.
 - Sonic archaeology — excavation, re-situation and re-authentication as compositional
   method, across acoustic, electroacoustic and machine-listening work
 - Timbre studies, phenomenology of listening, and the cognition of timbral form
-- AI-assisted composition and co-creative real-time systems — SoMax 2, FluCoMa, RAVE
+- Composition with machine learning and co-creative real-time systems — SoMax 2, FluCoMa, RAVE
 - Corpus-based composition: corpus construction and live interaction with ensemble
   performance
 - Rhizomatic, non-hierarchical musical structures — node-based, non-linear temporal
