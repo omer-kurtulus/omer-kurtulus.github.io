@@ -42,7 +42,8 @@ concert, Baltimore, spring 2027) · Commission: *an arche*, Liam Battle — cell
 performers, quadraphonic diffusion and light · Commission: *Fazz*, Mikayla Farmer — oboe,
 electronics and light · Commission: *Yörüngeler*, Duo Latitude — two saxophones and
 fixed media · Commission: *Assemblage*, Markus Wenninger — disassembled
-flute and electronics
+flute and electronics · Honorable Mention / Runner-Up, Cello Call for Scores,
+Ronan C.K. (*Sublet*)
 
 **2025** — Selected Composer, Toledo Symphony Orchestra (*Animal*) · Commission:
 *Focus*, FLYDLPHN Ensemble · Selected Composer, Flash Mass / Siteworks, Ensemble

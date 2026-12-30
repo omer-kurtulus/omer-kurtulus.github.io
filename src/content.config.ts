@@ -58,6 +58,7 @@ export const ACTIVITY_KINDS = [
   'founded',
   'commission',
   'selection',
+  'award',
 ] as const;
 
 export type ActivityKind = (typeof ACTIVITY_KINDS)[number];
@@ -79,6 +80,8 @@ export const ACTIVITY_KIND_META: Record<ActivityKind, { label: string }> = {
   commission: { label: 'Commission' },
   // A work of Ömer's chosen by performers or a festival (a call for scores).
   selection: { label: 'Selected work' },
+  // A prize or honourable mention for one of Ömer's works.
+  award: { label: 'Award' },
 };
 
 const mediaItem = z.object({
