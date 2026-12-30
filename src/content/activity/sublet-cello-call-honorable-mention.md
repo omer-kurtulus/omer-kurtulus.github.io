@@ -9,10 +9,10 @@ organiser: Cello Call for Scores, Ronan C.K.
 role: Honorable Mention / Runner-Up
 summary: >-
   Sublet was named among the Honorable Mentions / Runner-Ups of the Cello Call
-  for Scores, Ronan C.K., chosen from 118 submissions from four continents.
+  for Scores, Ronan C.K.
 status: published
 needsReview: false
 ---
 
 *Sublet* was named among the Honorable Mentions / Runner-Ups of the Cello Call
-for Scores, Ronan C.K., chosen from 118 submissions from four continents.
+for Scores, Ronan C.K.
